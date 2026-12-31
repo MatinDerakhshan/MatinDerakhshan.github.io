@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"/>
+<title>Matin Derakhshan, Founder &amp; CEO, Muscat International Entity</title>
+<meta name="description" content="Muscat International Entity helps companies run on data and AI: analytics, dashboards, LLM assistants, forecasting and automation."/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet"/>
+<style>
+/* Palette: midnight navy = trust, royal blue = intelligence, cyan = clarity, violet = innovation, gold = leadership */
+:root{--bg:#050A18;--ink:#EAF1FF;--mute:#93A1C3;--blue:#4F7CFF;--cyan:#27D7F2;--violet:#8B6BFF;--gold:#F4BE5A;--teal:#3FD6C6;--line:rgba(120,150,255,.2);--glass:rgba(16,26,56,.66);--brand:linear-gradient(110deg,var(--cyan),var(--blue) 28%,var(--violet) 52%,var(--gold) 76%,var(--cyan));--e:cubic-bezier(.2,.7,.2,1);--nav:62px;--dp:'Sora','Segoe UI',Arial,sans-serif;--tx:'Instrument Sans','Segoe UI',Arial,sans-serif}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{font-size:clamp(12.5px,min(.9vh + 8px,.55vw + 11.5px),17px);scroll-behavior:smooth;scroll-snap-type:y mandatory;-webkit-text-size-adjust:100%;overflow-x:clip}
+body{font-family:var(--tx);background:var(--bg);color:var(--ink);line-height:1.5;overflow-x:clip;-webkit-tap-highlight-color:transparent}
+h1,h2,h3,h4,.dp{font-family:var(--dp)}a{color:inherit}button{font-family:var(--tx)}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:6px}
+.aur{position:fixed;inset:0;z-index:0;pointer-events:none;background:radial-gradient(45% 40% at 12% 8%,rgba(79,124,255,.22),transparent 70%),radial-gradient(40% 40% at 92% 30%,rgba(139,107,255,.16),transparent 70%),radial-gradient(40% 35% at 50% 100%,rgba(39,215,242,.1),transparent 70%)}
+#glow{position:fixed;width:480px;height:480px;margin:-240px 0 0 -240px;border-radius:50%;background:radial-gradient(circle,rgba(79,124,255,.14),transparent 65%);pointer-events:none;z-index:1}
+#bar{position:fixed;top:0;left:0;height:3px;width:0;background:var(--brand);z-index:200;box-shadow:0 0 12px var(--cyan)}
+.w{max-width:1120px;margin:0 auto;padding:0 5%;position:relative;z-index:2;width:100%}
+
+/* nav */
+nav{position:fixed;inset:0 0 auto;z-index:100;background:rgba(5,10,24,.72);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
+nav .w{display:flex;justify-content:space-between;align-items:center;height:var(--nav)}
+.logo{display:flex;align-items:center;gap:.7rem;text-decoration:none;font:800 .95rem var(--dp);letter-spacing:-.01em}.logo svg{width:30px;height:30px}.logo small{display:block;font:400 .66rem var(--tx);color:var(--mute)}
+.links{display:flex;gap:1.6rem;list-style:none}.links a{font-size:.9rem;color:var(--mute);text-decoration:none;position:relative;padding:.3rem 0;transition:color .25s}
+.links a::after{content:'';position:absolute;left:0;bottom:-2px;height:2px;width:100%;background:var(--brand);transform:scaleX(0);transform-origin:left;transition:transform .4s var(--e)}
+.links a:hover,.links a.on{color:var(--ink)}.links a:hover::after,.links a.on::after{transform:scaleX(1)}
+.nr{display:flex;align-items:center;gap:.6rem}
+.mbtn{display:inline-flex;align-items:center;gap:.5rem;padding:.42rem .9rem;border-radius:99px;border:1px solid var(--line);background:rgba(16,26,56,.6);color:var(--ink);font:500 .78rem var(--tx);cursor:pointer;transition:border-color .25s}.mbtn:hover{border-color:var(--gold)}
+.mbtn i{width:8px;height:8px;border-radius:50%;background:var(--cyan);box-shadow:0 0 10px var(--cyan)}
+.mnu{display:none;width:42px;height:42px;border-radius:12px;border:1px solid var(--line);background:rgba(16,26,56,.6);cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:5px}
+.mnu span{width:18px;height:2px;border-radius:2px;background:var(--ink);transition:transform .35s var(--e)}
+.mnu[aria-expanded=true] span:nth-child(1){transform:translateY(3.5px) rotate(45deg)}.mnu[aria-expanded=true] span:nth-child(2){transform:translateY(-3.5px) rotate(-45deg)}
+.mpanel{position:absolute;top:100%;left:0;right:0;display:none;flex-direction:column;padding:.4rem 5% 1.2rem;background:rgba(5,10,24,.97);border-bottom:1px solid var(--line)}
+.mpanel.open{display:flex;animation:drop .35s var(--e)}.mpanel a{padding:1rem 0;border-bottom:1px solid var(--line);text-decoration:none;font-size:1.05rem}
+.dots{position:fixed;right:1rem;top:50%;transform:translateY(-50%);z-index:90;display:flex;flex-direction:column;gap:.8rem}
+.dots a{display:flex;align-items:center;justify-content:flex-end;gap:.6rem;text-decoration:none;color:var(--mute);font-size:.72rem}
+.dots a span{opacity:0;transform:translateX(6px);transition:opacity .3s,transform .4s var(--e);white-space:nowrap}.dots a:hover span,.dots a.on span{opacity:1;transform:none}
+.dots a i{width:9px;height:9px;border-radius:50%;border:2px solid var(--mute);transition:all .35s var(--e)}.dots a.on i{background:var(--cyan);border-color:var(--cyan);box-shadow:0 0 10px var(--cyan);transform:scale(1.25)}
+
+/* screens: every topic fits one screen */
+.scr{min-height:100vh;min-height:100svh;scroll-snap-align:start;scroll-snap-stop:always;display:flex;flex-direction:column;justify-content:center;padding:calc(var(--nav) + .9rem) 0 1.1rem;position:relative}
+.hd .k{color:var(--cyan);font-weight:600;font-size:.88rem;margin-bottom:.35rem;display:flex;align-items:center;gap:.6rem}.hd .k::before{content:'';width:1.5rem;height:2px;background:var(--brand);border-radius:2px}
+h2{font-size:clamp(1.45rem,1rem + 1.5vw + .8vh,2.5rem);letter-spacing:-.035em;line-height:1.1;margin-bottom:.45rem;font-weight:800;max-width:22em}
+.sub{color:var(--mute);font-size:.98rem;max-width:50em;margin-bottom:1rem}
+.pill{display:inline-block;font-size:.66rem;font-weight:700;letter-spacing:.04em;padding:.14rem .55rem;border-radius:99px;background:rgba(244,190,90,.14);color:var(--gold);border:1px solid rgba(244,190,90,.35);vertical-align:middle}
+.gl{position:relative;background:var(--glass);border:1px solid var(--line);border-radius:18px;backdrop-filter:blur(14px);overflow:hidden;transition:border-color .35s,transform .45s var(--e)}
+.gl::after{content:'';position:absolute;inset:0;background:radial-gradient(300px circle at var(--mx,50%) var(--my,50%),rgba(79,124,255,.2),transparent 60%);opacity:0;transition:opacity .35s;pointer-events:none}.gl:hover{border-color:rgba(139,170,255,.5)}.gl:hover::after{opacity:1}
+.a{opacity:0;transform:translateY(24px);transition:opacity .7s var(--e) calc(var(--i,0)*.07s),transform .8s var(--e) calc(var(--i,0)*.07s)}
+.scr.on .a{opacity:1;transform:none}.scr:not(.on) .a{transition-delay:0s;transition-duration:.35s}.scr.above:not(.on) .a{transform:translateY(-24px)}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.7rem;flex:0 0 auto;min-height:3.2rem;padding:0 1.8rem;border-radius:16px;font:600 .98rem var(--tx);text-decoration:none;cursor:pointer;position:relative;isolation:isolate;overflow:hidden;white-space:nowrap;transition:transform .25s var(--e),color .3s}
+.btn svg{width:19px;height:19px;stroke:currentColor;fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.btn.pri{background:var(--brand);background-size:200% 100%;color:#04101F;animation:flow 5s linear infinite,aura 2.6s ease-out infinite;box-shadow:0 12px 34px -10px rgba(79,124,255,.85)}
+.btn.pri::before{content:'';position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.65),transparent);transform:skewX(-20deg);animation:shine 3.4s ease-in-out infinite}
+.btn.pri svg{animation:nudge 1.5s ease-in-out infinite}.btn.pri:hover{transform:translateY(-3px)}
+.btn.sec{color:var(--ink);background:rgba(139,170,255,.4)}
+.btn.sec::before{content:'';position:absolute;inset:-70%;background:conic-gradient(from 0deg,transparent 0 35%,var(--cyan) 68%,var(--gold) 90%,transparent);animation:spin 3.6s linear infinite;z-index:-2}
+.btn.sec::after{content:'';position:absolute;inset:2px;border-radius:14px;background:#0A1330;z-index:-1;transition:background .3s}
+.btn.sec:hover{color:var(--gold);transform:translateY(-3px)}.btn.sec:hover::after{background:#101C42}.btn.sec svg{transition:transform .4s var(--e)}.btn.sec:hover svg{transform:rotate(-12deg) scale(1.15)}
+.rp{position:absolute;width:10px;height:10px;margin:-5px;border-radius:50%;background:rgba(255,255,255,.55);transform:scale(0);animation:rip .7s var(--e) forwards;pointer-events:none}
+
+/* hero */
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:2.4rem;align-items:center}
+.chip{display:inline-flex;align-items:center;gap:.6rem;padding:.4rem 1rem;border:1px solid var(--line);border-radius:99px;background:var(--glass);font-size:.82rem;color:var(--cyan);margin-bottom:1rem}.chip i{width:8px;height:8px;border-radius:50%;background:var(--cyan);animation:ping 2s infinite}
+h1{font-size:clamp(2.1rem,1.3rem + 2.6vw + 1vh,4.1rem);line-height:1;letter-spacing:-.045em;font-weight:800}
+h1 span{background:var(--brand);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:flow 7s linear infinite}
+.rot{font:600 clamp(1rem,.9rem + .6vw,1.45rem) var(--dp);margin:.8rem 0 .7rem;min-height:1.8em;color:var(--gold)}.rot::after{content:'';display:inline-block;width:3px;height:1.1em;margin-left:5px;vertical-align:-.2em;background:var(--gold);animation:blink 1s steps(1) infinite}
+.lead{color:var(--mute);font-size:1.02rem;max-width:34em;margin-bottom:1.2rem}.lead b{color:var(--ink);font-weight:600}
+.cta{display:flex;gap:1rem;flex-wrap:wrap;align-items:center}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:.7rem;margin-top:1.4rem}.st{padding:.8rem .8rem}
+.st b{font:800 1.6rem var(--dp);letter-spacing:-.04em;line-height:1;display:block;background:var(--brand);-webkit-background-clip:text;background-clip:text;color:transparent}
+.st span{display:block;font-size:.72rem;color:var(--mute);margin-top:.35rem;line-height:1.3}
+.pipe{list-style:none;display:flex;flex-direction:column}
+.pn{position:relative;display:grid;grid-template-columns:2.8rem 1fr;gap:.9rem;align-items:center;padding:.8rem 1rem;border-radius:16px;border:1px solid var(--line);background:var(--glass)}
+.pn+.pn{margin-top:1.2rem}.pn+.pn::before{content:'';position:absolute;left:calc(1rem + 1.4rem - 1px);top:-1.2rem;height:1.2rem;width:2px;background:linear-gradient(var(--line),rgba(39,215,242,.6))}
+.pn+.pn::after{content:'';position:absolute;left:calc(1rem + 1.4rem - 3px);top:-1.2rem;width:6px;height:6px;border-radius:50%;background:var(--cyan);box-shadow:0 0 10px var(--cyan);animation:fdot 2.4s ease-in-out infinite}
+.pn:nth-child(3)::after{animation-delay:.5s}.pn:nth-child(4)::after{animation-delay:1s}
+.pn .ic{width:2.8rem;height:2.8rem;border-radius:12px;display:grid;place-items:center;background:linear-gradient(135deg,rgba(79,124,255,.3),rgba(39,215,242,.12));border:1px solid var(--line)}
+.ic svg{width:1.4rem;height:1.4rem;stroke:var(--cyan);fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.pn b{display:block;font:700 .98rem var(--dp)}.pn span{font-size:.82rem;color:var(--mute)}.pn:last-child{border-color:rgba(244,190,90,.5)}
+
+/* tabs */
+.tabs{display:flex;gap:.4rem;margin-bottom:.9rem;flex-wrap:wrap}
+.tabs button{font:600 .88rem var(--tx);padding:.5rem 1.05rem;border-radius:99px;border:1px solid var(--line);background:rgba(16,26,56,.6);color:var(--mute);cursor:pointer;transition:color .25s,border-color .25s,background .3s}
+.tabs button:hover{color:var(--ink);border-color:var(--cyan)}.tabs button[aria-selected=true]{color:#04101F;background:linear-gradient(110deg,var(--cyan),var(--blue));border-color:transparent}
+.tp{display:none}.tp.on{display:block;animation:tabin .45s var(--e)}
+.pad{padding:1.2rem 1.4rem}
+
+/* about */
+.ov{display:grid;grid-template-columns:1.1fr .9fr;gap:1rem}.ov p{color:#C3D0EE;font-size:1rem}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:1rem}.facts small{display:block;font-size:.72rem;color:var(--cyan)}.facts b{font:600 .9rem var(--dp);line-height:1.3}
+.path{list-style:none;position:relative;display:flex;flex-direction:column;gap:1rem;padding-left:1.6rem}.path::before{content:'';position:absolute;left:5px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--cyan),var(--violet),var(--gold))}
+.path li{position:relative}.path li::before{content:'';position:absolute;left:-1.6rem;top:.35rem;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid var(--cyan);box-shadow:0 0 10px var(--cyan)}.path li:last-child::before{border-color:var(--gold);background:var(--gold);box-shadow:0 0 12px var(--gold)}
+.path small{color:var(--gold);font-weight:600;font-size:.74rem}.path b{display:block;font:700 .98rem var(--dp)}.path span{font-size:.84rem;color:var(--mute)}
+.xp{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem}.xp .gl{padding:.9rem 1rem}.xp b{display:block;font:700 .95rem var(--dp);line-height:1.25}.xp em{display:block;font-style:normal;color:var(--gold);font-weight:600;font-size:.82rem;margin:.1rem 0}.xp small{color:var(--mute);font-size:.74rem}.xp p{font-size:.84rem;color:#B9C8F5;margin-top:.45rem;line-height:1.45}
+.cr{display:grid;grid-template-columns:1fr 1fr;gap:1rem}.cr h3{font-size:1rem;margin-bottom:.6rem}.cr ul{list-style:none;display:flex;flex-direction:column;gap:.55rem}.cr li{font-size:.88rem;color:var(--mute)}.cr li b{color:var(--ink);font-weight:600}
+.chips{display:flex;flex-wrap:wrap;gap:.4rem}.chips span{font-size:.76rem;padding:.25rem .7rem;border-radius:99px;border:1px solid var(--line);color:#B9C8F5;background:rgba(79,124,255,.1)}
+
+/* packages */
+.flow{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem;margin-bottom:.9rem}
+.flow span{padding:.38rem .85rem;border-radius:99px;border:1px solid var(--line);background:rgba(79,124,255,.08);font-size:.82rem;font-weight:600;color:var(--mute);transition:all .4s var(--e)}
+.flow span.on{color:#04101F;background:linear-gradient(110deg,var(--cyan),var(--blue));border-color:transparent;transform:translateY(-2px)}
+.flow i{width:14px;height:2px;background:var(--line);flex:0 0 auto}
+.pkg{display:grid;grid-template-columns:.78fr 1.22fr;gap:1rem}
+.pl{display:flex;flex-direction:column;gap:.5rem}
+.pl button{text-align:left;padding:.7rem 1rem;border-radius:14px;border:1px solid var(--line);background:var(--glass);color:var(--ink);cursor:pointer;transition:border-color .3s,transform .3s var(--e),background .3s;position:relative}
+.pl button b{display:block;font:700 .92rem var(--dp)}.pl button span{font-size:.76rem;color:var(--mute);display:block;line-height:1.35}
+.pl button:hover{border-color:var(--cyan);transform:translateX(4px)}.pl button[aria-selected=true]{border-color:var(--cyan);background:rgba(39,215,242,.1)}
+.pl button[aria-selected=true]::before{content:'';position:absolute;left:0;top:20%;bottom:20%;width:3px;border-radius:3px;background:var(--cyan)}
+.pd{padding:1.4rem 1.6rem;display:flex;flex-direction:column;gap:.8rem}.pd h3{font-size:1.25rem;letter-spacing:-.02em}.pd .pr{color:#C3D0EE;font-size:1rem}
+.pd h4{font:600 .74rem var(--tx);color:var(--cyan);letter-spacing:.04em}.pd ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:.5rem .9rem}.pd li{font-size:.88rem;color:#B9C8F5;padding-left:1.1rem;position:relative}.pd li::before{content:'';position:absolute;left:0;top:.55em;width:6px;height:6px;border-radius:2px;background:var(--gold);transform:rotate(45deg)}
+.pd .bf{font-size:.88rem;color:var(--mute);border-top:1px solid var(--line);padding-top:.8rem}.pd .bf b{color:var(--ink)}
+.note{color:var(--mute);font-size:.86rem;margin-top:.8rem}
+
+/* case */
+.cs{display:grid;grid-template-columns:.9fr 1.1fr;gap:1.2rem;align-items:start}
+.mini{display:flex;gap:.4rem;margin-bottom:.7rem}.mini button{flex:1;font:600 .84rem var(--tx);padding:.5rem .6rem;border-radius:12px;border:1px solid var(--line);background:rgba(16,26,56,.6);color:var(--mute);cursor:pointer}.mini button[aria-selected=true]{color:var(--ink);border-color:var(--cyan);background:rgba(39,215,242,.1)}
+.bl{list-style:none;display:flex;flex-direction:column;gap:.7rem}.bl li{font-size:.95rem;color:#C3D0EE;padding-left:1.2rem;position:relative}.bl li::before{content:'';position:absolute;left:0;top:.6em;width:7px;height:7px;border-radius:50%;background:var(--cyan)}
+.ba{position:relative;border-radius:18px;overflow:hidden;border:1px solid var(--line);aspect-ratio:4/3.1;background:#0A1330;user-select:none;touch-action:pan-y}
+.ba-p{position:absolute;inset:0;padding:2.9rem 1.1rem 1rem;overflow:hidden}.ba-b{background:#121C36}.ba-a{background:linear-gradient(135deg,#0C1838,#09112B);clip-path:inset(0 0 0 var(--pos,50%))}
+.ba-f{font:600 .74rem var(--tx);color:#9AA7C7;margin-bottom:.6rem}
+.xl{display:grid;grid-template-columns:2.6rem repeat(5,1fr);gap:2px;font-size:.78rem}.xl b,.xl i{padding:.3rem .3rem;background:#1A2543;border:1px solid #26335A;font-style:normal;color:#C9D3EE;text-align:center;overflow:hidden;white-space:nowrap}.xl b{background:#22305A;font-weight:600}
+.xl .w1{background:#4A3F1A;color:#FFD98A}.xl .w2{background:#4D2226;color:#FF9A9A}
+.ba-note{margin-top:.8rem;display:inline-block;padding:.4rem .7rem;background:var(--gold);color:#241800;border-radius:6px;font-size:.76rem;font-weight:600;transform:rotate(-1.5deg)}
+.ba-lab{position:absolute;top:.8rem;font-size:.72rem;font-weight:700;padding:.2rem .7rem;border-radius:99px;z-index:3}.ba-lab.l{left:.8rem;background:rgba(255,107,107,.2);color:#FF9A9A}.ba-lab.r{right:.8rem;background:rgba(63,214,198,.2);color:var(--teal)}
+.ba-h{position:absolute;top:0;bottom:0;left:var(--pos,50%);width:2px;margin-left:-1px;background:var(--cyan);box-shadow:0 0 14px var(--cyan);z-index:4;pointer-events:none}
+.ba-h::after{content:'⇆';position:absolute;top:50%;left:50%;width:40px;height:40px;margin:-20px;border-radius:50%;background:var(--bg);border:2px solid var(--cyan);display:grid;place-items:center;color:var(--cyan)}
+.ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;z-index:5;margin:0}
+.seg{display:flex;align-items:center;gap:.4rem;margin-top:.6rem;font-size:.74rem;color:var(--mute)}.seg button{font:600 .8rem var(--tx);padding:.4rem 1rem;border-radius:99px;border:1px solid var(--line);background:rgba(16,26,56,.6);color:var(--mute);cursor:pointer;transition:all .3s}.seg button[aria-pressed=true]{color:#04101F;background:linear-gradient(110deg,var(--cyan),var(--blue));border-color:transparent}.seg span{margin-left:.4rem}
+.dh{font:700 .92rem var(--dp);margin-bottom:.15rem}.ds{font-size:.74rem;color:var(--mute);margin-bottom:.6rem;line-height:1.35}
+.hm{display:grid;grid-template-columns:auto repeat(7,1fr);gap:3px;font-size:.66rem;color:var(--mute);align-items:center}.hm i{height:1.6rem;border-radius:5px;font-style:normal;display:grid;place-items:center;color:#041020;font-weight:700;font-size:.68rem}
+.hc3{background:#3FD6C6}.hc2{background:#F4BE5A}.hc1{background:#FF6B6B}
+.lg{font-size:.72rem;color:var(--mute);margin-top:.5rem;display:flex;align-items:center;flex-wrap:wrap;gap:.3rem .5rem}.lg b{color:var(--ink)}.lg i{display:inline-block;width:10px;height:10px;border-radius:3px}
+.cl{margin-top:.7rem;padding:.6rem .8rem;border-radius:12px;border:1px solid rgba(255,107,107,.5);background:rgba(255,107,107,.1);font-size:.8rem;color:#FFD0D0;line-height:1.4}.cl b{color:#fff}
+.arch{display:grid;grid-template-columns:repeat(4,1fr);gap:.9rem}.arch .col{padding:1rem;position:relative}.arch h4{font:700 .8rem var(--dp);color:var(--cyan);margin-bottom:.5rem}
+.arch li{list-style:none;font-size:.84rem;color:var(--mute);padding:.28rem 0;border-bottom:1px dashed var(--line)}.arch li:last-child{border:0}
+.arch .col::after{content:'→';position:absolute;right:-.72rem;top:50%;margin-top:-.7rem;color:var(--gold);font-size:1.1rem;z-index:2;animation:nx 1.6s ease-in-out infinite}.arch .col:last-child::after{display:none}
+.gov{margin-top:.8rem;padding:.7rem 1.1rem;border:1px dashed rgba(244,190,90,.5);border-radius:14px;color:#E9D3A0;font-size:.86rem;text-align:center}
+.ch6{display:grid;grid-template-columns:repeat(6,1fr);gap:.6rem}.ch6>div{padding:.8rem .7rem;position:relative;animation:rise .6s var(--e) both}.ch6>div:nth-child(2){animation-delay:.12s}.ch6>div:nth-child(3){animation-delay:.24s}.ch6>div:nth-child(4){animation-delay:.36s}.ch6>div:nth-child(5){animation-delay:.48s}.ch6>div:nth-child(6){animation-delay:.6s}
+.ch6 small{display:block;font-size:.7rem;color:var(--cyan);font-weight:600}.ch6 b{display:block;font:800 1.35rem var(--dp);letter-spacing:-.03em;margin:.2rem 0;line-height:1.1}.ch6 span{font-size:.72rem;color:var(--mute);line-height:1.35;display:block}.ch6>div:last-child{border-color:rgba(255,107,107,.6)}.ch6>div:last-child b{color:#FF9A9A}
+.ch6>div:not(:last-child)::after{content:'→';position:absolute;right:-.62rem;top:42%;color:var(--gold);z-index:2}
+.tg{display:grid;grid-template-columns:1.25fr 1.4fr .9fr;gap:1rem;align-items:center;padding:.65rem 0;border-bottom:1px solid var(--line)}.tg:last-of-type{border:0}
+.tg b{font:600 .9rem var(--tx)}.tg small{display:block;font-size:.72rem;color:#8392B5;line-height:1.35}
+.bar{position:relative;height:12px;border-radius:12px;background:rgba(255,255,255,.07)}.bar .band{position:absolute;top:0;bottom:0;border-radius:12px;background:var(--teal);transform-origin:left;animation:band 1s .2s var(--e) both}.bar .mk{position:absolute;top:-4px;width:3px;height:20px;border-radius:2px;background:#C9D3EE;margin-left:-1px}
+.tv{font:700 .92rem var(--dp);text-align:right}.tv small{font:400 .7rem var(--tx);color:var(--mute)}
+.calc{display:grid;grid-template-columns:1.15fr .85fr;gap:1rem}.cin{display:grid;grid-template-columns:1fr 1fr;gap:.7rem 1.2rem}
+.cin label{display:flex;justify-content:space-between;gap:.6rem;font-size:.8rem;color:#CBD7F7;line-height:1.3}.cin output{font-weight:700;color:var(--cyan);white-space:nowrap}.cin input{width:100%;accent-color:#27D7F2;margin-top:.25rem;height:20px}
+.cout{display:grid;grid-template-columns:1fr 1fr;gap:.6rem}.cout>div{padding:.6rem .8rem;border-radius:12px;background:rgba(79,124,255,.1);border:1px solid var(--line)}.cout span{font-size:.72rem;color:var(--mute);display:block}.cout b{font:800 1.35rem var(--dp);letter-spacing:-.03em}.cout b.g{background:var(--brand);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent}
+.cout small{grid-column:1/-1;font-size:.7rem;color:#8392B5;line-height:1.45}
+.ask{display:flex;flex-direction:column;padding:1rem 1.1rem}.ask-h{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;margin-bottom:.6rem}.ask-h b{font-family:var(--dp)}.ask-h small{color:var(--mute);font-size:.76rem}
+.ask-log{overflow:auto;display:flex;flex-direction:column;gap:.7rem;height:clamp(180px,34vh,300px);padding-right:.3rem;scrollbar-width:thin;overscroll-behavior:contain}
+.msg{max-width:94%;padding:.7rem .9rem;border-radius:14px;font-size:.88rem;line-height:1.5;animation:pop .4s var(--e)}.msg.u{align-self:flex-end;background:rgba(79,124,255,.25);border:1px solid rgba(79,124,255,.4)}.msg.a{align-self:flex-start;background:rgba(16,26,56,.85);border:1px solid var(--line)}
+.msg .src{display:block;margin-top:.5rem;font-size:.7rem;color:var(--mute)}.mc{display:block;margin-top:.6rem}.mc svg{width:100%;max-width:340px;height:auto;display:block}.ct{display:block;font:600 .74rem var(--tx);color:#C9D3EE;margin-bottom:.2rem}
+.think i{display:inline-block;width:6px;height:6px;margin-right:4px;border-radius:50%;background:var(--cyan);animation:bounce 1s infinite}.think i:nth-child(2){animation-delay:.15s}.think i:nth-child(3){animation-delay:.3s}
+.ask-chips{display:flex;flex-wrap:wrap;gap:.4rem;margin:.7rem 0}.ask-chips button{font:500 .8rem var(--tx);padding:.45rem .8rem;border-radius:99px;border:1px solid var(--line);background:rgba(79,124,255,.1);color:#CBD7F7;cursor:pointer;text-align:left;transition:border-color .25s,transform .25s var(--e)}.ask-chips button:hover{border-color:var(--cyan);transform:translateY(-2px)}
+.ask-in{display:flex;gap:.5rem}.ask-in input{flex:1;min-width:0;padding:.7rem .9rem;border-radius:12px;border:1px solid var(--line);background:rgba(5,10,24,.7);color:var(--ink);font:400 .88rem var(--tx)}.ask-in input:focus{outline:2px solid var(--cyan);outline-offset:1px}
+.ask-in button{width:46px;border-radius:12px;border:0;background:var(--brand);background-size:200% 100%;color:#04101F;cursor:pointer;display:grid;place-items:center}.ask-in button svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.c-bar{fill:#4F7CFF}.c-hot{fill:#F4BE5A}.c-bar,.c-hot{transform-box:fill-box;transform-origin:50% 100%;animation:growb .8s var(--e) both}.c-txt{fill:#93A1C3;font:10px var(--tx)}.c-ht{fill:#F4BE5A;font-weight:700}
+.c-th{stroke:#F4BE5A;stroke-dasharray:3 3;stroke-width:1}.c-gd{stroke:rgba(120,150,255,.15);stroke-width:1}
+.c-lo,.c-lh{fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1;animation:drawp 1.3s var(--e) .1s forwards}.c-lo{stroke:#4F7CFF;stroke-width:1.6;opacity:.55}.c-lh{stroke:#F4BE5A;stroke-width:2.6}
+
+/* trust */
+.tr3{display:grid;grid-template-columns:repeat(3,1fr);gap:.9rem}.tr3 .gl{padding:1.1rem 1.2rem}.tr3 .ic{width:2.6rem;height:2.6rem;border-radius:12px;display:grid;place-items:center;background:linear-gradient(135deg,rgba(79,124,255,.3),rgba(39,215,242,.12));border:1px solid var(--line);margin-bottom:.7rem}
+.tr3 h3{font-size:1rem;margin-bottom:.3rem}.tr3 p{color:var(--mute);font-size:.86rem}.tr3 .chips{margin-top:.7rem}.tr3 .chips span{font-size:.7rem;padding:.18rem .6rem}
+
+/* insights */
+.ins{display:grid;grid-template-columns:1.15fr .85fr;gap:1.2rem;align-items:stretch}.ins .tabs button{padding:.45rem .9rem}
+.ic2{padding:1.3rem 1.5rem}.ic2 small{color:var(--gold);font-weight:600;font-size:.76rem}.ic2 h3{font-size:1.2rem;margin:.2rem 0 .6rem;letter-spacing:-.02em}.ic2 p{color:#C3D0EE;font-size:.98rem}.ic2 .rf{margin-top:.9rem;font-size:.74rem;color:#8392B5}
+.fig{padding:1rem 1.2rem}.fig h4{font:700 .9rem var(--dp);margin-bottom:.5rem}.fig svg{width:100%;height:auto;display:block}.fig .cap{font-size:.72rem;color:var(--mute);margin-top:.5rem}
+.fig .c-txt{font-size:17px}.fig .z{fill:rgba(63,214,198,.14)}.fig .ax{stroke:#3A4E75}.fig .p1{fill:none;stroke:#27D7F2;stroke-width:2.6}.fig .p2{fill:none;stroke:#FF8A8A;stroke-width:2.6}.fig .p3{fill:none;stroke:#F4BE5A;stroke-width:3}
+.fig .p1,.fig .p2,.fig .p3{stroke-dasharray:1;stroke-dashoffset:1}.scr.on .fig .p1,.scr.on .fig .p2,.scr.on .fig .p3{animation:drawp 1.6s var(--e) .3s forwards}.fig .key{display:flex;flex-wrap:wrap;gap:.2rem .9rem;margin-top:.5rem;font-size:.72rem;color:#B9C8F5}.fig .key i{display:inline-block;width:16px;height:3px;border-radius:3px;margin-right:.4rem;vertical-align:middle}
+
+/* contact */
+.fin{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center}
+.mk{display:inline-flex;align-items:center;gap:.7rem;color:var(--gold);font-weight:600;font-size:.92rem;margin-bottom:1rem}.mk svg{width:26px;height:26px}
+.mh{font-size:clamp(2rem,1.2rem + 2.8vw + 1vh,4rem);line-height:1.04;letter-spacing:-.045em;margin-bottom:.9rem;background:var(--brand);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:flow 8s linear infinite;max-width:13em}
+.ms{color:var(--mute);font-size:1.02rem;max-width:30em}
+.cc{padding:1.5rem 1.6rem}.cc h3{font-size:1.15rem;margin-bottom:.3rem}.cc p{color:var(--mute);font-size:.9rem;margin-bottom:1rem}
+.ml{font:800 clamp(1.05rem,.9rem + .9vw,1.6rem) var(--dp);letter-spacing:-.03em;text-decoration:none;background:var(--brand);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:flow 6s linear infinite;overflow-wrap:anywhere;display:inline-block}
+.ch{display:flex;gap:.8rem 1.6rem;flex-wrap:wrap;margin-top:1rem;font-size:.92rem;color:var(--mute);align-items:center}.ch a{text-decoration:none;border-bottom:1px solid var(--line);transition:.2s}.ch a:hover{color:var(--gold);border-color:var(--gold)}
+.cp{font:600 .84rem var(--tx);padding:.5rem 1rem;border-radius:99px;border:1px solid var(--line);background:rgba(16,26,56,.6);color:var(--ink);cursor:pointer;transition:border-color .25s,color .25s,transform .25s var(--e)}.cp:hover{border-color:var(--gold);color:var(--gold)}.cp:active{transform:scale(.95)}
+.foot{margin-top:1.4rem;font-size:.76rem;color:#6F7FA3}
+.toast{position:fixed;left:50%;bottom:26px;z-index:300;padding:.7rem 1.2rem;border-radius:12px;background:rgba(10,18,40,.96);border:1px solid var(--cyan);color:var(--ink);font-size:.9rem;transform:translate(-50%,30px);opacity:0;pointer-events:none;transition:opacity .35s,transform .5s var(--e)}.toast.on{opacity:1;transform:translate(-50%,0)}
+
+@keyframes flow{to{background-position:200% 0}}@keyframes shine{0%{left:-60%}55%,100%{left:140%}}@keyframes aura{0%{box-shadow:0 0 0 0 rgba(39,215,242,.55),0 12px 34px -10px rgba(79,124,255,.85)}100%{box-shadow:0 0 0 20px rgba(39,215,242,0),0 12px 34px -10px rgba(79,124,255,.85)}}
+@keyframes spin{to{transform:rotate(360deg)}}@keyframes nudge{50%{transform:translateY(4px)}}@keyframes blink{50%{opacity:0}}@keyframes ping{70%{box-shadow:0 0 0 9px rgba(39,215,242,0)}0%{box-shadow:0 0 0 0 rgba(39,215,242,.7)}}
+@keyframes drop{from{opacity:0;transform:translateY(-10px)}}@keyframes rip{to{transform:scale(40);opacity:0}}@keyframes tabin{from{opacity:0;transform:translateY(10px)}}@keyframes fdot{0%{transform:translateY(0);opacity:0}20%{opacity:1}80%{opacity:1}100%{transform:translateY(1.2rem);opacity:0}}
+@keyframes pop{from{opacity:0;transform:translateY(8px) scale(.98)}}@keyframes bounce{50%{transform:translateY(-5px);opacity:.5}}@keyframes growb{from{transform:scaleY(0)}}@keyframes drawp{to{stroke-dashoffset:0}}@keyframes nx{50%{transform:translateX(4px)}}@keyframes rise{from{opacity:0;transform:translateY(14px)}}@keyframes band{from{transform:scaleX(0)}}
+
+@media(hover:none){#glow{display:none}}
+@media(max-width:960px){.links{display:none}.mnu{display:inline-flex}.dots{display:none}.hero,.ov,.cs,.pkg,.calc,.ins,.fin,.cr{grid-template-columns:1fr}.hero{gap:1rem}.arch{grid-template-columns:1fr 1fr}.arch .col::after{display:none}.ch6{grid-template-columns:repeat(3,1fr)}.ch6>div::after{display:none}.tr3{grid-template-columns:1fr 1fr}.xp{display:flex;overflow-x:auto;gap:.8rem;scroll-snap-type:x mandatory;padding-bottom:.4rem}.xp .gl{flex:0 0 78%;scroll-snap-align:start}}
+@media(max-width:700px){.logo small{display:none}.logo{font-size:.88rem}#mot span{display:none}#mot{padding:.55rem}.gl{backdrop-filter:none;background:rgba(16,26,56,.84)}.cta .btn{flex:1 1 100%}.stats{grid-template-columns:1fr 1fr;margin-top:1rem}.tabs{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.tabs button{flex:0 0 auto}.pl{flex-direction:row;overflow-x:auto;scrollbar-width:none}.pl button{flex:0 0 auto}.pl button span{display:none}.pl button:hover{transform:none}.pd ul{grid-template-columns:1fr}.pipe .pn span{display:none}.tr3{grid-template-columns:1fr}.tr3 p{font-size:.8rem}.cin{grid-template-columns:1fr}.cout{grid-template-columns:1fr 1fr}.tg{grid-template-columns:1fr}.ba{aspect-ratio:1/1.05}.xl{font-size:.62rem}.cs{gap:.8rem}.ch6{grid-template-columns:1fr 1fr}.ask-log{height:clamp(150px,26vh,260px)}}
+@media(max-height:620px){html{scroll-snap-type:none}.scr{min-height:0}.a{opacity:1;transform:none}}u{text-decoration:none}
+.calm{scroll-behavior:auto}.calm *,.calm *::before,.calm *::after{animation:none!important;transition:none!important}.calm .a,.calm .ch6>div{opacity:1;transform:none}.calm .fig .p1,.calm .fig .p2,.calm .fig .p3,.calm .c-lo,.calm .c-lh{stroke-dashoffset:0}.calm .mbtn i{background:#44507A;box-shadow:none}
+
+/* short laptops */
+@media(min-width:961px) and (max-height:760px){
+ .scr{padding-top:calc(var(--nav) + .4rem);padding-bottom:.6rem}.hd .sub{margin-bottom:.6rem}.hd .k{margin-bottom:.2rem}
+ .ba{aspect-ratio:4/2.6}.bl{gap:.5rem}.bl li{font-size:.88rem}.cs .note{display:none}
+ .tr3 .ic{display:none}.tr3 .gl{padding:.8rem .95rem}.tr3 p{font-size:.8rem}.tr3 .chips{margin-top:.5rem}
+ .pd{padding:1rem 1.2rem}.pl button{padding:.55rem .9rem}.xp .gl{padding:.75rem .9rem}.ov p{font-size:.92rem}
+}
+/* phones: one idea per screen, swipe for the rest */
+@media(max-width:700px){
+ html{scroll-snap-type:y proximity}.scr{padding-top:calc(var(--nav) + .4rem);padding-bottom:.6rem}
+ h2{font-size:1.35rem;margin-bottom:.35rem}.hd .sub{display:none}#services .hd .sub{display:block;font-size:.84rem;margin-bottom:.6rem}.hd .k{font-size:.8rem}
+ .hero .pipe{display:none}.chip{font-size:.72rem;margin-bottom:.7rem}.rot{margin:.5rem 0}.lead{font-size:.92rem;margin-bottom:.9rem}
+ .stats{gap:.5rem}.st{padding:.6rem}.st b{font-size:1.3rem}.st span{font-size:.66rem}
+ .ov,.cr,.tr3,.arch,.ch6{display:flex;overflow-x:auto;gap:.8rem;scroll-snap-type:x mandatory;padding-bottom:.4rem;scrollbar-width:none}
+ .ov>*,.cr>*,.tr3>*,.arch>*,.ch6>*{flex:0 0 86%;scroll-snap-align:start}
+ .ov p{font-size:.9rem}.facts{gap:.6rem}.path{gap:.7rem}.path b{font-size:.9rem}.path span{font-size:.78rem}.chips span{font-size:.68rem;padding:.2rem .55rem}.xp .gl{flex:0 0 80%}
+ .flow{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-bottom:.6rem}.flow span{flex:0 0 auto}.pl{margin-bottom:.1rem}
+ .pd{padding:.9rem 1rem;gap:.5rem}.pd h3{font-size:1.05rem}.pd .pr{font-size:.88rem}.pd li{font-size:.8rem}.pd .bf{font-size:.8rem;padding-top:.5rem}
+ .cs{gap:.5rem}.cs .gl.pad{padding:.65rem .8rem}.cs .note{display:none}.ba{aspect-ratio:1/.7}.ba-f{display:none}.ba-p{padding-top:2.4rem}.bl{gap:.45rem}.bl li{font-size:.8rem}.mini{margin-bottom:.5rem}.mini button{padding:.4rem;font-size:.78rem}
+ .ba-p{padding:2.6rem .8rem .6rem}.ds{display:none}.dh{font-size:.8rem}.hm i{height:1.25rem;font-size:.6rem}.hm{gap:2px;font-size:.58rem}.cl{font-size:.7rem;padding:.45rem .6rem;margin-top:.45rem}.lg{margin-top:.3rem;font-size:.64rem}.xl{font-size:.58rem}.ba-note{font-size:.66rem;margin-top:.5rem}
+ .ch6>div{padding:.7rem}.ch6 b{font-size:1.15rem}.arch .col{padding:.8rem}.arch li{font-size:.8rem}.gov{font-size:.74rem;padding:.5rem .8rem}
+ .tg{grid-template-columns:1fr auto;gap:.25rem .6rem;padding:.45rem 0}.tg small{display:none}.tg .bar{grid-column:1/-1;order:3}.tg b{font-size:.82rem}.tv{font-size:.82rem}.tv small{display:none}.pad .lg{font-size:.62rem}
+ .calc{gap:.5rem}.calc .pad{padding:.7rem .8rem}.cin{grid-template-columns:1fr 1fr;gap:.4rem .7rem}.cin label{font-size:.64rem}.cin input{height:16px}.cout{gap:.4rem}.cout>div{padding:.45rem .6rem}.cout b{font-size:1.05rem}.cout span{font-size:.62rem}.cout small{font-size:.58rem}
+ .ask{padding:.7rem .8rem}.ask-log{height:clamp(110px,21vh,200px)}.ask-chips{margin:.5rem 0}.ask-chips button{font-size:.72rem;padding:.35rem .6rem}
+ .tr3 .gl{padding:.9rem}.tr3 .ic{width:2.2rem;height:2.2rem;margin-bottom:.4rem}.tr3 p{font-size:.8rem}.note{font-size:.72rem;margin-top:.4rem}
+ .ic2{padding:.9rem 1rem}.ic2 h3{font-size:1rem;margin-bottom:.4rem}.ic2 p{font-size:.86rem}.ins{gap:.6rem}.ins .note{display:none}.fig{padding:.7rem .8rem}.fig .key,.fig .cap{display:none}.fig h4{font-size:.8rem}.fig svg{max-height:30vh}
+ .fin{gap:1rem}.mh{font-size:1.9rem}.ms{font-size:.92rem}.cc{padding:1.1rem}.foot{margin-top:.8rem}
+}
+
+/* ===== restored motion ===== */
+#net{position:fixed;inset:0;z-index:0;pointer-events:none}
+.aur{animation:drift 18s ease-in-out infinite alternate}
+@keyframes drift{to{transform:translate3d(-3%,2%,0) scale(1.08)}}
+#glow{transition:transform .12s linear}
+.a{filter:blur(6px);transition:opacity .8s var(--e) calc(var(--i,0)*.07s),transform .9s var(--e) calc(var(--i,0)*.07s),filter .8s var(--e) calc(var(--i,0)*.07s)}
+.scr.on .a{filter:none}
+.scr:not(.on) .tr3 .a:nth-child(3n+1),.scr:not(.on) .xp .a:nth-child(3n+1){transform:translateX(-70px) rotate(-3deg) scale(.94)}
+.scr:not(.on) .tr3 .a:nth-child(3n),.scr:not(.on) .xp .a:nth-child(3n){transform:translateX(70px) rotate(3deg) scale(.94)}
+.scr:not(.on) .tr3 .a:nth-child(3n+2){transform:translateY(60px) scale(.9)}
+.st i{display:block;height:3px;border-radius:3px;background:rgba(255,255,255,.08);margin-top:.6rem;overflow:hidden}
+.st i::before{content:'';display:block;height:100%;width:var(--p);background:var(--brand);transform:scaleX(0);transform-origin:left;transition:transform 1.6s .4s var(--e)}
+.scr.on .st i::before{transform:scaleX(1)}
+.gl.tilt,.pipe{transform-style:preserve-3d}
+.btn.mag{will-change:transform}
+.cue{position:absolute;left:50%;bottom:.8rem;width:24px;height:38px;margin-left:-12px;border:2px solid var(--line);border-radius:14px;transition:opacity .4s;z-index:2}
+.cue::before{content:'';position:absolute;left:50%;top:7px;width:4px;height:8px;margin-left:-2px;border-radius:3px;background:var(--cyan);animation:wheel 1.8s ease-in-out infinite}
+@keyframes wheel{0%{opacity:0;transform:translateY(0)}30%{opacity:1}100%{opacity:0;transform:translateY(14px)}}
+@media(max-width:700px){.cue{display:none}}
+.calm .a{filter:none!important}.calm .st i::before{transform:scaleX(1)}.calm #net{display:none}
+</style>
+</head>
+<body>
+<canvas id="net"></canvas><div class="aur"></div><div id="glow"></div><div id="bar"></div>
+<nav><div class="w">
+  <a href="#hero" class="logo"><svg viewBox="0 0 32 32"><defs><linearGradient id="lgo" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#27D7F2"/><stop offset=".6" stop-color="#4F7CFF"/><stop offset="1" stop-color="#F4BE5A"/></linearGradient></defs><polygon points="16,2 28,9 28,23 16,30 4,23 4,9" fill="none" stroke="url(#lgo)" stroke-width="2"/><polygon points="16,9 22,12.5 22,19.5 16,23 10,19.5 10,12.5" fill="url(#lgo)"/></svg><span>Muscat International Entity<small>AI &amp; Data-Driven Advisory</small></span></a>
+  <ul class="links"><li><a href="#about">About</a></li><li><a href="#services">Packages</a></li><li><a href="#case">Case study</a></li><li><a href="#trust">Trust</a></li><li><a href="#insights">Insights</a></li><li><a href="#contact">Contact</a></li></ul>
+  <div class="nr"><button class="mbtn" id="mot" type="button" aria-pressed="true" title="Turn page animations on or off"><i></i><span>Motion on</span></button><button class="mnu" id="mnu" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mpanel"><span></span><span></span></button></div>
+</div>
+<div class="mpanel" id="mpanel"><a href="#about">About</a><a href="#services">Packages</a><a href="#case">Case study</a><a href="#trust">Trust</a><a href="#insights">Insights</a><a href="#contact">Contact</a></div></nav>
+<div class="dots" id="dots" aria-label="Page sections"></div>
+
+<main>
+<!-- 1. HOME -->
+<header class="scr on" id="hero" data-label="Home" data-nav="hero"><div class="w hero">
+  <div>
+    <div class="chip a"><i></i>Muscat International Entity · Founder &amp; CEO</div>
+    <h1 class="a">Matin <span>Derakhshan</span></h1>
+    <div class="rot a" id="rot" aria-live="off"></div>
+    <p class="lead a">My company builds <b>data analysis, live dashboards, custom LLMs, decision-support systems and automation</b> for other companies, so their leaders decide with evidence instead of instinct.</p>
+    <div class="cta a"><a class="btn pri" href="#services"><span>Explore our packages</span><svg viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a><a class="btn sec" href="#contact"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 10h18"/></svg><span>Book a conversation</span></a></div>
+    <div class="stats a">
+      <div class="gl st"><b><u data-t="4">4</u>+</b><span>Years in analytics and operations</span><i style="--p:80%"></i></div>
+      <div class="gl st"><b><u data-t="5">5</u></b><span>Organisations worked with</span><i style="--p:62%"></i></div>
+      <div class="gl st"><b>−<u data-t="25">25</u>%</b><span>Processing time after an ERP workflow redesign</span><i style="--p:25%"></i></div>
+      <div class="gl st"><b><u data-t="13">13</u>+</b><span>Certifications earned</span><i style="--p:90%"></i></div>
+    </div>
+  </div>
+  <ol class="pipe a" aria-label="How data becomes a decision">
+    <li class="pn"><div class="ic"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v6c0 1.7 3.6 3 8 3s8-1.3 8-3V6M4 12v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/></svg></div><div><b>Your data</b><span>ERP, HR systems, spreadsheets, documents</span></div></li>
+    <li class="pn"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5zM3 13l9 5 9-5M3 17l9 5 9-5"/></svg></div><div><b>Governed data layer</b><span>One definition for every metric</span></div></li>
+    <li class="pn"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3a4 4 0 00-4 4v1a3 3 0 00-2 5 3 3 0 002 5 4 4 0 008 0 3 3 0 002-5 3 3 0 00-2-5V7a4 4 0 00-4-4zM12 3v18"/></svg></div><div><b>Models and LLM</b><span>Forecasts, and answers with sources</span></div></li>
+    <li class="pn"><div class="ic"><svg viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg></div><div><b>Decisions and actions</b><span>Alerts, approvals, reports. People decide.</span></div></li>
+  </ol>
+</div><div class="cue" aria-hidden="true"></div></header>
+
+<!-- 2. ABOUT -->
+<section class="scr" id="about" data-label="About" data-nav="about"><div class="w">
+  <div class="hd a"><div class="k">About</div><h2>An analyst’s rigour with a founder’s accountability</h2></div>
+  <div class="a" data-tabs>
+    <div class="tabs" role="tablist"><button role="tab" data-t="ov" aria-selected="true">Overview</button><button role="tab" data-t="xp" aria-selected="false">Experience</button><button role="tab" data-t="cr" aria-selected="false">Credentials</button></div>
+    <div class="tp on" data-p="ov"><div class="ov">
+      <div class="gl pad"><p>I am an industrial engineer and data analyst. I led a team of business analysts at Snapp Group, redesigned ERP-based workflows at TANA Energy Group, and now run Muscat International Entity, which builds AI and data-driven systems for other companies. My work spans business analysis, dashboards, forecasting, LLM systems and process automation, and I explain results to executives in plain, decision-ready language.</p>
+        <div class="facts"><div><small>Current role</small><b>Founder &amp; CEO</b></div><div><small>Focus</small><b>AI, analytics and automation</b></div><div><small>Education</small><b>B.Sc. Industrial Engineering</b></div><div><small>Languages</small><b>Persian (native), English (B2)</b></div></div></div>
+      <div class="gl pad"><ul class="path">
+        <li><small>2020 to 2023</small><b>Analyst and planner</b><span>Project control, business plans and financial models for startups and energy companies.</span></li>
+        <li><small>2023 to 2024</small><b>Systems and analytics lead</b><span>ERP workflow redesign at TANA Energy Group, then dashboards, forecasts and a team of analysts at Snapp Group.</span></li>
+        <li><small>Now</small><b>Founder &amp; CEO</b><span>Builds analytics, LLM and automation systems for companies at Muscat International Entity.</span></li></ul></div>
+    </div></div>
+    <div class="tp" data-p="xp"><div class="xp">
+      <div class="gl"><b>Founder &amp; CEO</b><em>Muscat International Entity</em><small>Present</small><p>Builds analytics, monitoring, LLM and decision-support systems for other companies.</p></div>
+      <div class="gl"><b>Business Analyst, Supervisor</b><em>Snapp Group</em><small>Jan 2024 to Sep 2024 · Tehran</small><p>Led a team of analysts. Built dashboards and driver-availability forecasts for senior management.</p></div>
+      <div class="gl"><b>Business System Analyst</b><em>TANA Energy Group</em><small>Jul 2023 to Feb 2024 · Tehran</small><p>Redesigned the Commercial workflow on ERP, cutting processing time by 25%. Implemented an ERP-based HR solution.</p></div>
+      <div class="gl"><b>Support and Marketing Specialist</b><em>Caspian Holding</em><small>May 2023 to Nov 2023 · Tehran</small><p>Ran campaigns for ISO certification and industrial training services.</p></div>
+      <div class="gl"><b>Project Control and IT</b><em>Tana Energy (Payane Azadegan)</em><small>Aug 2020 to Dec 2020 · Tehran</small><p>Scheduled projects in Primavera P6, applied earned value management and automated reporting.</p></div>
+      <div class="gl"><b>Business Plan Strategy Expert</b><em>PSR</em><small>Jan 2020 to Aug 2021 · Tehran</small><p>Wrote business plans, financial models and investor pitch decks for startups.</p></div>
+    </div></div>
+    <div class="tp" data-p="cr"><div class="cr">
+      <div class="gl pad"><h3>Education, research and leadership</h3><ul><li><b>B.Sc. Industrial Engineering</b>, Qom University of Technology, 2020 to 2025</li><li><b>Research:</b> “Enhancing HR Performance through BI-Driven KPI Monitoring”, on how KPI monitoring in BI systems raises productivity and lowers cost</li><li><b>Secretary</b>, Industrial Engineering Scientific Association, 2021 to 2023</li></ul></div>
+      <div class="gl pad"><h3>Certifications</h3><div class="chips"><span>Business Intelligence, Daneshkar, 2025</span><span>Revenue Operations, HubSpot Academy, 2025</span><span>Excel assessment, LinkedIn, 2025</span><span>Business Process Standardization, Harvard (online)</span><span>ISO 9001</span><span>ISO 31000</span><span>EFQM</span><span>BPM / BPR</span><span>KPI analysis, Isfahan UT</span><span>Supply chain modelling, Mazandaran University</span><span>Knowledge management, Sharif UT</span><span>Python, Iran University of Science &amp; Technology</span><span>ICDL Septet</span></div>
+        <h3 style="margin-top:.9rem">Toolkit</h3><div class="chips"><span>Python</span><span>SQL</span><span>R</span><span>DAX</span><span>Power BI</span><span>Tableau</span><span>MS SQL Server</span><span>ERP</span><span>Primavera P6</span><span>LLMs and RAG</span></div></div>
+    </div></div>
+  </div>
+</div></section>
+
+<!-- 3. PACKAGES -->
+<section class="scr" id="services" data-label="Packages" data-nav="services"><div class="w">
+  <div class="hd a"><div class="k">Service packages</div><h2>Packages for every layer of business analytics</h2><p class="sub">From strategy to automation. Each package stands alone, and they combine into one programme. We usually recommend starting with the Diagnostic.</p></div>
+  <div class="flow a" id="flow" aria-label="The layers each package covers"></div>
+  <div class="pkg a"><div class="pl" id="pl" role="tablist" aria-orientation="vertical"></div><div class="gl pd" id="pd" aria-live="polite"></div></div>
+</div></section>
+
+<!-- 4. CASE STUDY (screen 1) -->
+<section class="scr" id="case" data-label="Case study" data-nav="case"><div class="w">
+  <div class="hd a"><div class="k">Case study <span class="pill">Illustrative sample</span></div><h2>HR support and workforce planning for a manufacturer</h2><p class="sub">A worked scenario: about 1,200 employees, three shifts, and HR and production planning both working in spreadsheets. Figures are illustrative and the assumptions are stated.</p></div>
+  <div class="cs a">
+    <div class="gl pad" data-tabs>
+      <div class="mini" role="tablist"><button role="tab" data-t="pb" aria-selected="true">The problem</button><button role="tab" data-t="bd" aria-selected="false">What we would build</button></div>
+      <div class="tp on" data-p="pb"><ul class="bl"><li>Employees ask HR the same policy and payroll questions every day, and answers differ between supervisors.</li><li>The weekly staffing report takes an analyst about two working days to assemble from attendance, ERP and planning files.</li><li>Planners see staffing gaps only on the day, so the fix is overtime or agency labour. HR and planning also quote different headcounts.</li></ul></div>
+      <div class="tp" data-p="bd"><ul class="bl"><li>One governed data layer with a single definition of headcount, absence, overtime and coverage.</li><li>An HR policy assistant that answers from approved documents, cites its source and hands hard cases to a person.</li><li>A workforce model that turns the production plan into required hours, compares them with expected availability and alerts planners early.</li></ul></div>
+    </div>
+    <div>
+      <div class="ba" id="ba" style="--pos:100%">
+        <div class="ba-p ba-b" aria-hidden="true"><div class="ba-f">weekly_staffing_FINAL_v7 (2).xlsx</div>
+          <div class="xl"><b></b><b>Mon</b><b>Tue</b><b>Wed</b><b>Thu</b><b>Fri</b>
+            <b>A</b><i>22</i><i>22</i><i>21</i><i>22</i><i>22</i>
+            <b>B</b><i>22</i><i class="w1">20?</i><i class="w2">#REF!</i><i>22</i><i class="w1">19*</i>
+            <b>C</b><i>18</i><i>18</i><i>18</i><i class="w1">18/20</i><i>18</i>
+            <b>HR</b><i>64</i><i class="w1">62</i><i class="w1">61</i><i>64</i><i class="w2">see email</i>
+            <b>Plan</b><i>66</i><i>66</i><i class="w1">?</i><i>66</i><i>66</i></div>
+          <div class="ba-note">HR and Planning disagree. Which headcount is right?</div></div>
+        <div class="ba-p ba-a" id="baAfter"></div>
+        <span class="ba-lab l">Before</span><span class="ba-lab r">After</span><div class="ba-h"></div>
+        <input id="baIn" type="range" min="0" max="100" value="100" aria-label="Drag to compare before and after"/>
+      </div>
+      <div class="seg" role="group" aria-label="Compare"><button type="button" data-v="100" aria-pressed="true">Before</button><button type="button" data-v="0" aria-pressed="false">After</button><span>or drag the handle · illustrative mock-up</span></div>
+    </div>
+  </div>
+</div></section>
+
+<!-- 5. CASE STUDY (screen 2) -->
+<section class="scr" id="case2" data-label="Case details" data-nav="case"><div class="w">
+  <div class="hd a"><div class="k">Case study <span class="pill">Illustrative sample</span></div><h2>How it works, what we measure, what it could save</h2></div>
+  <div class="a" data-tabs>
+    <div class="tabs" role="tablist"><button role="tab" data-t="ar" aria-selected="true">How it fits together</button><button role="tab" data-t="we" aria-selected="false">Worked example</button><button role="tab" data-t="tg" aria-selected="false">What we measure</button><button role="tab" data-t="sv" aria-selected="false">Savings estimate</button><button role="tab" data-t="tr" aria-selected="false">Try it</button></div>
+    <div class="tp on" data-p="ar">
+      <div class="arch">
+        <div class="gl col"><h4>Sources</h4><ul><li>HR system</li><li>Attendance and time</li><li>ERP and shop-floor system</li><li>Production plan</li><li>Policy documents</li></ul></div>
+        <div class="gl col"><h4>Governed data layer</h4><ul><li>Shared definitions</li><li>Quality checks</li><li>Access control</li><li>Audit log</li></ul></div>
+        <div class="gl col"><h4>Intelligence</h4><ul><li>HR policy assistant with citations</li><li>Production plan to required hours</li><li>Absence forecast as a range</li></ul></div>
+        <div class="gl col"><h4>Actions</h4><ul><li>Coverage alerts</li><li>Leave and shift-swap approvals</li><li>Weekly planning pack</li><li>Escalation to a person</li></ul></div>
+      </div>
+      <div class="gov">Across every layer: data protection impact assessment, role-based access, human review of decisions about people, evaluation and monitoring.</div>
+    </div>
+    <div class="tp" data-p="we">
+      <div class="ch6">
+        <div class="gl"><small>1 · Planned output</small><b>4,600</b><span>units, Packaging line, Shift B, Wednesday</span></div>
+        <div class="gl"><small>2 · Standard time</small><b>115.0 h</b><span>4,600 × 1.5 min ÷ 60</span></div>
+        <div class="gl"><small>3 · At 85% efficiency</small><b>135.3 h</b><span>115.0 ÷ 0.85</span></div>
+        <div class="gl"><small>4 · Operators required</small><b>20</b><span>135.3 ÷ 7.0 productive hours = 19.3, rounded up</span></div>
+        <div class="gl"><small>5 · Operators available</small><b>19.6 / 18</b><span>median / cautious view. 21 scheduled, less expected absence of 1.4 (median) or 3 (90th percentile)</span></div>
+        <div class="gl"><small>6 · Gap, cautious view</small><b>2</b><span>operators, or 14 productive hours. The planner decides.</span></div>
+      </div>
+      <p class="note">At the median forecast the shortfall is under one operator (20 − 19.6 = 0.4). We plan to the 90th percentile because an under-staffed line usually costs more than a small buffer. Sample numbers.</p>
+    </div>
+    <div class="tp" data-p="tg"><div class="gl pad"><div id="tgl"></div></div></div>
+    <div class="tp" data-p="sv"><div class="calc">
+      <div class="gl pad"><div class="cin">
+        <div><label for="cR">HR requests per month <output id="vR">900</output></label><input id="cR" type="range" min="100" max="5000" step="50" value="900"/></div>
+        <div><label for="cN">Recurring reports per month <output id="vN">8</output></label><input id="cN" type="range" min="1" max="40" step="1" value="8"/></div>
+        <div><label for="cM">Minutes to handle one request <output id="vM">12</output></label><input id="cM" type="range" min="2" max="45" step="1" value="12"/></div>
+        <div><label for="cH">Hours to prepare one report <output id="vH">6</output></label><input id="cH" type="range" min="1" max="24" step="1" value="6"/></div>
+        <div><label for="cA">Share the assistant resolves (assumption) <output id="vA">50%</output></label><input id="cA" type="range" min="10" max="80" step="5" value="50"/></div>
+        <div><label for="cB">Share of report work automated (assumption) <output id="vB">60%</output></label><input id="cB" type="range" min="20" max="90" step="5" value="60"/></div>
+        <div><label for="cC">Loaded cost per hour, your currency <output id="vC">20</output></label><input id="cC" type="range" min="0" max="150" step="1" value="20"/></div>
+      </div></div>
+      <div class="gl pad"><div class="cout">
+        <div><span>Hours saved per month</span><b class="g" id="oH">0</b></div><div><span>Full-time equivalent (160 h per month)</span><b id="oF">0</b></div>
+        <div><span>Hours saved per year</span><b id="oY">0</b></div><div><span>Annual value of time saved</span><b class="g" id="oC">0</b></div>
+        <small>Hours saved = requests × minutes ÷ 60 × assistant share + reports × hours × automated share. A planning estimate from your own inputs. It excludes build and running costs, and the two share assumptions drive the result, so measure your real baseline first.</small></div></div>
+    </div></div>
+    <div class="tp" data-p="tr"><div class="gl ask">
+      <div class="ask-h"><span class="pill">Sample</span><b>Ask your data</b><small>Fictional plant · attendance and shift plan</small></div>
+      <div class="ask-log" id="askLog" aria-live="polite"></div>
+      <div class="ask-chips" id="askChips"></div>
+      <form class="ask-in" id="askForm" autocomplete="off"><input id="askIn" type="text" placeholder="Pick a question, or type: coverage, overtime, absence" aria-label="Your question"/><button type="submit" aria-label="Send question"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></form>
+    </div></div>
+  </div>
+</div></section>
+
+<!-- 6. TRUST -->
+<section class="scr" id="trust" data-label="Trust" data-nav="trust"><div class="w">
+  <div class="hd a"><div class="k">Trust and governance</div><h2>Built for companies that answer to auditors, regulators and their own people</h2><p class="sub">Every engagement is designed around recognised legal principles and international standards, so privacy, security and accountability are part of the system from day one.</p></div>
+  <div class="tr3">
+    <div class="gl a"><div class="ic"><svg viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 018 0v3"/></svg></div><h3>Privacy by design</h3><p>We collect only what a use case needs, for a stated purpose, and complete a data protection impact assessment before HR data goes live.</p><div class="chips"><span>GDPR</span><span>Oman PDPL</span></div></div>
+    <div class="gl a"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/><path d="M9 12l2 2 4-4"/></svg></div><h3>Governed AI</h3><p>Every AI system has an owner, a documented purpose, a risk assessment and monitoring after launch.</p><div class="chips"><span>NIST AI RMF</span><span>ISO/IEC 42001</span></div></div>
+    <div class="gl a"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/><circle cx="19" cy="18" r="2"/></svg></div><h3>Information security</h3><p>Role-based access, encryption, logging and supplier review, with LLM applications tested against risks such as prompt injection.</p><div class="chips"><span>ISO/IEC 27001</span><span>OWASP LLM Top 10</span></div></div>
+    <div class="gl a"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg></div><h3>People stay accountable</h3><p>AI informs and a person decides. We do not build automated scoring of individual employees or emotion recognition.</p><div class="chips"><span>GDPR Art. 22</span><span>EU AI Act</span></div></div>
+    <div class="gl a"><div class="ic"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v6c0 1.7 3.6 3 8 3s8-1.3 8-3V6M4 12v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/></svg></div><h3>Your data stays yours</h3><p>You own your data and outputs. We can deploy in your cloud or on your premises, under a confidentiality and a data-processing agreement.</p><div class="chips"><span>NDA</span><span>DPA</span><span>Data residency</span></div></div>
+    <div class="gl a"><div class="ic"><svg viewBox="0 0 24 24"><path d="M9 3h6l4 4v14H5V3z"/><path d="M9 12h6M9 16h6M9 8h2"/></svg></div><h3>Evidence you can audit</h3><p>Every answer traces to its sources, model version and time. Evaluation reports and change logs are kept.</p><div class="chips"><span>Audit logs</span><span>Model documentation</span></div></div>
+  </div>
+  <p class="note a">These frameworks guide how we work. They are not certifications held by Muscat International Entity. Requirements differ by jurisdiction, so we confirm them at the start of each engagement.</p>
+</div></section>
+
+<!-- 7. INSIGHTS -->
+<section class="scr" id="insights" data-label="Insights" data-nav="insights"><div class="w">
+  <div class="hd a"><div class="k">Insight · Decision science for managers</div><h2>Deciding well, and on time</h2><p class="sub">Most costly decisions fail because the question was vague, the numbers were read with too much confidence, or the team waited for a certainty that never came. Five habits, and one way to measure them.</p></div>
+  <div class="a" data-tabs>
+    <div class="tabs" role="tablist"><button role="tab" data-t="h1" aria-selected="true">1 · Write it down</button><button role="tab" data-t="h2" aria-selected="false">2 · Base rate</button><button role="tab" data-t="h3" aria-selected="false">3 · Ranges</button><button role="tab" data-t="h4" aria-selected="false">4 · Price of waiting</button><button role="tab" data-t="h5" aria-selected="false">5 · Reduce noise</button><button role="tab" data-t="h6" aria-selected="false">Measure it</button></div>
+    <div class="ins"><div>
+      <div class="tp on gl ic2" data-p="h1"><small>Habit 1</small><h3>Write the decision down before you open the data</h3><p>A decision is a choice between options with a consequence. State it in one sentence, for example: “Do we add a third shift in the second quarter, and what evidence would change our mind?” Then choose the one or two metrics that bear on that choice. The rest is reporting.</p></div>
+      <div class="tp gl ic2" data-p="h2"><small>Habit 2</small><h3>Start from the base rate</h3><p>Before looking at your own case, ask how comparable cases usually turn out: project delays, forecast errors, new-hire ramp-up. Kahneman and Lovallo called this taking the outside view, and Flyvbjerg turned it into reference-class forecasting for project planning. It is the cheapest protection against optimism.</p></div>
+      <div class="tp gl ic2" data-p="h3"><small>Habit 3</small><h3>Think in ranges</h3><p>“Between 1,050 and 1,350, with 80% confidence” beats “1,200”. It lets you size a buffer, and later check whether your 80% ranges held the outcome four times in five. Forecasters who keep that score and get feedback tend to become better calibrated, a finding from Tetlock’s forecasting tournaments.</p></div>
+      <div class="tp gl ic2" data-p="h4"><small>Habit 4</small><h3>Put a price on waiting</h3><p>The value of information is the expected improvement in your decision (Howard, 1966). If no plausible result would change your choice, stop collecting data and decide. When a decision is easy to reverse, act on enough evidence, and save the extra rigour for choices that are hard to undo.</p></div>
+      <div class="tp gl ic2" data-p="h5"><small>Habit 5</small><h3>Reduce noise, then record the decision</h3><p>Professionals shown the same case often disagree far more than their leaders expect (Kahneman, Sibony and Sunstein). Judge independently first, score the options on shared criteria, then discuss. Write down the decision, its assumptions and the signal that would make you revisit it.</p></div>
+      <div class="tp gl ic2" data-p="h6"><small>Measure it</small><h3>Four numbers that show how you decide</h3><p><b>Decision cycle time</b>, from request to decision. <b>Forecast bias</b>, the average error as a share of the average actual. <b>Calibration</b>, how often outcomes land inside your stated ranges. <b>Reversal rate</b>, how often a decision is undone. Speed and accuracy are not opposites: move fast where a decision is reversible and take care where it is not.</p></div>
+      <p class="note">By Matin Derakhshan · Further reading: Kahneman and Lovallo (1993); Flyvbjerg (2006); Tetlock and Gardner (2015), <i>Superforecasting</i>; Howard (1966); Kahneman, Sibony and Sunstein (2021), <i>Noise</i>.</p>
+    </div>
+    <aside class="gl fig"><h4>The sweet spot of a decision</h4><div id="figSvg"></div><div class="key"><span><i style="background:#27D7F2"></i>Confidence from more information</span><span><i style="background:#FF8A8A"></i>Cost of waiting</span><span><i style="background:#F4BE5A"></i>Net value</span></div><p class="cap">Stylised illustration, not measured data. The shaded zone is where net value is within 10% of its peak.</p></aside></div>
+  </div>
+</div></section>
+
+<!-- 8. CONTACT -->
+<section class="scr" id="contact" data-label="Contact" data-nav="contact"><div class="w fin">
+  <div>
+    <div class="mk a"><svg viewBox="0 0 32 32"><polygon points="16,2 28,9 28,23 16,30 4,23 4,9" fill="none" stroke="#F4BE5A" stroke-width="2"/><polygon points="16,9 22,12.5 22,19.5 16,23 10,19.5 10,12.5" fill="#F4BE5A"/></svg>Muscat International Entity</div>
+    <h2 class="mh a">I turn company data into systems that decide.</h2>
+    <p class="ms a">From dashboards that see, to models that predict, to automations that act: I build what your data makes possible.</p>
+  </div>
+  <div class="gl cc a">
+    <h3>Ready to make your data decide?</h3>
+    <p>Tell me what your team decides every week, and I will show you what a system for it could look like. Remote-first, in English and Persian.</p>
+    <a class="ml" href="mailto:matin.derakhshan@gmail.com">matin.derakhshan@gmail.com</a>
+    <div class="ch"><button class="cp" id="cpy" type="button">Copy email</button><a href="https://linkedin.com/in/matin.derakhshan" target="_blank" rel="noopener">LinkedIn</a><a href="tel:+989036236226">(+98) 903 623 6226</a></div>
+    <p class="foot">© 2026 Muscat International Entity · Matin Derakhshan, Founder &amp; CEO</p>
+  </div>
+</div></section>
+</main>
+<div class="toast" id="toast" role="status" aria-live="polite">Email copied</div>
+<script>
+(()=>{
+let R=false;try{R=localStorage.getItem('motion')==='off'}catch(e){}
+const $$=(s,r=document)=>[...r.querySelectorAll(s)],$1=(s,r=document)=>r.querySelector(s),clamp=(t,a=0,b=1)=>Math.min(Math.max(t,a),b),root=document.documentElement;
+root.classList.toggle('calm',R);
+
+/* ---------- neural-network background ---------- */
+const cvn=$1('#net'),cxn=cvn.getContext('2d');let NW,NH,NP=[],nm={x:-999,y:-999},raf=0;
+function nrs(){NW=cvn.width=innerWidth;NH=cvn.height=innerHeight;NP=Array.from({length:Math.min(90,NW*NH/(innerWidth<700?26000:16000)|0)},()=>({x:Math.random()*NW,y:Math.random()*NH,vx:(Math.random()-.5)*.35,vy:(Math.random()-.5)*.35,g:Math.random()<.12}))}
+function ndr(){cxn.clearRect(0,0,NW,NH);for(const p of NP){if(!R){p.x+=p.vx;p.y+=p.vy}if(p.x<0||p.x>NW)p.vx*=-1;if(p.y<0||p.y>NH)p.vy*=-1;
+ const dx=nm.x-p.x,dy=nm.y-p.y;if(Math.hypot(dx,dy)<150&&!R){p.x+=dx*.006;p.y+=dy*.006}
+ cxn.beginPath();cxn.arc(p.x,p.y,p.g?2.2:1.4,0,7);cxn.fillStyle=p.g?'#F4BE5A':'#4F7CFF';cxn.fill()}
+ for(let i=0;i<NP.length;i++)for(let j=i+1;j<NP.length;j++){const a=NP[i],b=NP[j],d=Math.hypot(a.x-b.x,a.y-b.y);if(d<125){cxn.strokeStyle=`rgba(79,124,255,${.2*(1-d/125)})`;cxn.lineWidth=1;cxn.beginPath();cxn.moveTo(a.x,a.y);cxn.lineTo(b.x,b.y);cxn.stroke()}}
+ for(const p of NP){const d=Math.hypot(nm.x-p.x,nm.y-p.y);if(d<170){cxn.strokeStyle=`rgba(39,215,242,${.5*(1-d/170)})`;cxn.beginPath();cxn.moveTo(p.x,p.y);cxn.lineTo(nm.x,nm.y);cxn.stroke()}}
+ raf=R?0:requestAnimationFrame(ndr)}
+nrs();ndr();addEventListener('resize',nrs);addEventListener('pointermove',e=>{nm.x=e.clientX;nm.y=e.clientY});
+/* tilt + magnetic buttons + scroll cue */
+$$('.pipe').forEach(c=>{c.style.transition='transform .2s';c.addEventListener('pointermove',e=>{if(R)return;const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform=`perspective(1000px) rotateY(${x*8}deg) rotateX(${-y*8}deg)`});c.addEventListener('pointerleave',()=>c.style.transform='')});
+$$('.btn').forEach(b=>{b.addEventListener('pointermove',e=>{if(R)return;const r=b.getBoundingClientRect();b.style.transform=`translate(${(e.clientX-r.left-r.width/2)*.22}px,${(e.clientY-r.top-r.height/2)*.35}px)`});b.addEventListener('pointerleave',()=>b.style.transform='')});
+const cue=$1('.cue');addEventListener('scroll',()=>{if(cue)cue.style.opacity=scrollY>60?0:1},{passive:true});
+
+/* ---------- screens: active screen drives entrance and exit animation ---------- */
+const scr=$$('.scr');scr.forEach(s=>$$('.a',s).forEach((e,i)=>e.style.setProperty('--i',Math.min(i,9))));
+const dotsEl=$1('#dots'),links=$$('.links a'),bar=$1('#bar');
+scr.forEach(s=>{const a=document.createElement('a');a.href='#'+s.id;a.innerHTML=`<span>${s.dataset.label}</span><i></i>`;dotsEl.appendChild(a)});
+const dA=$$('a',dotsEl);let cur=-1,counted=false;
+function cnt(el){const t=+el.dataset.t,s=performance.now();(function f(n){const p=clamp((n-s)/1300);el.textContent=Math.round((1-Math.pow(1-p,3))*t);if(p<1)requestAnimationFrame(f)})(s)}
+function setCur(i){if(i===cur)return;cur=i;scr.forEach((s,j)=>{s.classList.toggle('on',j===i);s.classList.toggle('above',j<i)});dA.forEach((d,j)=>d.classList.toggle('on',j===i));
+ const nv=scr[i].dataset.nav;links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+nv));
+ if(i===0&&!counted){counted=true;if(!R)$$('.st [data-t]').forEach(cnt)}}
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)setCur(scr.indexOf(e.target))}),{threshold:.55});scr.forEach(s=>io.observe(s));setCur(0);
+addEventListener('scroll',()=>{const h=root;bar.style.width=h.scrollTop/Math.max(h.scrollHeight-innerHeight,1)*100+'%'},{passive:true});
+$$('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{const t=$1(a.getAttribute('href'));if(t){e.preventDefault();closeMenu();t.scrollIntoView({behavior:R?'auto':'smooth'})}}));
+
+/* ---------- menu, motion switch, glow, ripple, copy ---------- */
+const mnu=$1('#mnu'),mp=$1('#mpanel');
+function closeMenu(){mp.classList.remove('open');mnu.setAttribute('aria-expanded','false')}
+mnu.addEventListener('click',e=>{e.stopPropagation();const o=mp.classList.toggle('open');mnu.setAttribute('aria-expanded',String(o))});
+addEventListener('keydown',e=>{if(e.key==='Escape')closeMenu()});document.addEventListener('click',e=>{if(!mp.contains(e.target))closeMenu()});
+const mb=$1('#mot');
+function setMotion(off){R=off;root.classList.toggle('calm',off);mb.setAttribute('aria-pressed',String(!off));$1('span',mb).textContent=off?'Motion off':'Motion on';try{localStorage.setItem('motion',off?'off':'on')}catch(e){}if(!off&&!tyRun){tyRun=1;ty()}if(!off&&!raf)ndr()}
+mb.addEventListener('click',()=>setMotion(!R));
+const gw=$1('#glow');addEventListener('pointermove',e=>{if(!R)gw.style.transform=`translate(${e.clientX}px,${e.clientY}px)`});
+document.addEventListener('pointermove',e=>{const c=e.target.closest&&e.target.closest('.gl');if(c){const r=c.getBoundingClientRect();c.style.setProperty('--mx',e.clientX-r.left+'px');c.style.setProperty('--my',e.clientY-r.top+'px')}});
+$$('.btn').forEach(b=>b.addEventListener('pointerdown',e=>{if(R)return;if(navigator.vibrate)try{navigator.vibrate(8)}catch(x){}const r=b.getBoundingClientRect(),i=document.createElement('i');i.className='rp';i.style.left=e.clientX-r.left+'px';i.style.top=e.clientY-r.top+'px';b.appendChild(i);setTimeout(()=>i.remove(),700)}));
+const cpy=$1('#cpy'),ts=$1('#toast');
+function fb(t,ok){const a=document.createElement('textarea');a.value=t;a.style.cssText='position:fixed;opacity:0';document.body.appendChild(a);a.select();try{document.execCommand('copy');ok()}catch(e){}a.remove()}
+cpy.addEventListener('click',()=>{const t='matin.derakhshan@gmail.com',ok=()=>{cpy.textContent='Copied ✓';ts.classList.add('on');setTimeout(()=>{cpy.textContent='Copy email';ts.classList.remove('on')},1800)};if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(t).then(ok,()=>fb(t,ok));else fb(t,ok)});
+
+/* ---------- hero role line ---------- */
+const T=['Founder & CEO','Building custom LLM systems','Turning data into decisions','Automating company operations'],ro=$1('#rot');let ti=0,ci=0,del=0,tyRun=1;
+function ty(){const t=T[ti];if(R){ro.textContent=t;tyRun=0;return}ro.textContent=t.slice(0,ci);if(!del&&ci++===t.length){del=1;return setTimeout(ty,1600)}if(del&&--ci===0){del=0;ti=(ti+1)%T.length}setTimeout(ty,del?28:55)}ty();
+
+/* ---------- generic tabs ---------- */
+$$('[data-tabs]').forEach(g=>{const bs=$$('[role=tab]',g),ps=$$('.tp',g);
+ const sel=k=>{bs.forEach(b=>{const on=b.dataset.t===k;b.setAttribute('aria-selected',String(on));b.tabIndex=on?0:-1});ps.forEach(p=>p.classList.toggle('on',p.dataset.p===k))};
+ bs.forEach((b,i)=>{b.addEventListener('click',()=>sel(b.dataset.t));b.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){const n=bs[(i+(e.key==='ArrowRight'?1:bs.length-1))%bs.length];n.focus();sel(n.dataset.t)}})})});
+
+/* ---------- packages ---------- */
+const LAY=['Strategy','KPIs','Data','Models','Decisions','Automation'];
+const PK=[
+ {t:'Business Analytics Diagnostic',s:'See how you decide today',p:'A clear picture of how your company decides today, and where better evidence would change the outcome.',r:['KPI tree from strategy to operations','Data-readiness scorecard','Ranked inventory of recurring decisions','Prioritised roadmap with named owners'],b:'leadership teams starting, or restarting, an analytics programme.',l:[0,1,2]},
+ {t:'Executive Decision Dashboards',s:'One governed view of the numbers',p:'One governed view of the numbers leadership acts on, with the same definition in every meeting.',r:['Agreed metric definitions in one semantic layer','Role-based views in Power BI or Tableau','Threshold alerts and a review rhythm','Documentation your team can maintain'],b:'management teams that spend meetings reconciling numbers.',l:[1,2,4]},
+ {t:'Forecasting & Planning Models',s:'Forecasts with honest uncertainty',p:'Forecasts with honest uncertainty, tested before anyone relies on them.',r:['Forecasts as ranges, not single points','Back-tests against a simple baseline','Scenario comparison for key decisions','Documentation and monitoring'],b:'planning, operations, finance and HR teams.',l:[3,4]},
+ {t:'Enterprise LLM Assistants',s:'Answers from your own documents',p:'An assistant that answers from your own documents and data, and shows its source.',r:['Retrieval over approved company sources','Permission-aware access','Evaluation set built with your experts','Usage and audit logs'],b:'HR, operations and support teams with repetitive questions.',l:[2,3,5]},
+ {t:'Process Automation & Integration',s:'Routine work that runs itself',p:'Routine work that runs itself, with people reviewing the exceptions.',r:['Workflow redesign before automation','Integration across ERP, HR, planning and reporting','Automated approvals and recurring report packs','Exception queues and run-books'],b:'teams buried in manual hand-offs and copied spreadsheets.',l:[4,5]},
+ {t:'Analytics Office on Retainer',s:'A senior function on call',p:'A senior analytics function without building one from scratch.',r:['Standing cadence of monitoring and model upkeep','Leadership questions answered as they arise','Coaching and documentation for your team','Regular governance reviews'],b:'companies that want continuity after the first projects.',l:[0,1,2,3,4,5]}];
+const flow=$1('#flow'),pl=$1('#pl'),pd=$1('#pd');
+flow.innerHTML=LAY.map(l=>`<span>${l}</span>`).join('<i></i>');const fs=$$('span',flow);
+PK.forEach((k,i)=>{const b=document.createElement('button');b.type='button';b.setAttribute('role','tab');b.innerHTML=`<b>${k.t.replace('&','&amp;')}</b><span>${k.s}</span>`;b.addEventListener('click',()=>showPk(i));b.addEventListener('mouseenter',()=>{if(matchMedia('(hover:hover)').matches)showPk(i)});pl.appendChild(b)});
+const pb=$$('button',pl);
+function showPk(i){const k=PK[i];pb.forEach((b,j)=>b.setAttribute('aria-selected',String(j===i)));fs.forEach((f,j)=>f.classList.toggle('on',k.l.includes(j)));
+ pd.innerHTML=`<h3>${k.t.replace('&','&amp;')}</h3><p class="pr">${k.p}</p><div><h4>You receive</h4><ul>${k.r.map(x=>`<li>${x}</li>`).join('')}</ul></div><p class="bf"><b>Best for</b> ${k.b}</p>`;
+ if(!R){pd.style.animation='none';void pd.offsetWidth;pd.style.animation='tabin .45s var(--e)'}}
+showPk(0);
+
+/* ---------- one small sample dataset: every number is computed from it ---------- */
+const SH=['A','B','C'],DY=['Mon','Tue','Wed','Thu','Fri','Sat','Sun'],DYF=['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'],ALERT=95,REQ=20;
+const COV=[[98,97,96,98,99,100,100],[97,94,90,96,98,100,100],[99,98,97,99,100,100,100]]; // Packaging line: operators available (cautious view) as % of required
+const OT=[6.8,11.4,8.9];                                                                  // overtime, % of regular hours, by shift
+const ABS={Packaging:[3.1,3.3,3.9,4.6],Assembly:[2.8,2.7,2.9,2.8],Warehouse:[3.5,3.4,3.6,3.5],Quality:[1.9,2.0,1.8,2.1]}; // % of scheduled days, 4 weeks
+const sum=a=>a.reduce((x,y)=>x+y,0),mean=a=>sum(a)/a.length,f1=x=>x.toFixed(1);
+const cells=[];COV.forEach((r,i)=>r.forEach((v,d)=>cells.push({v,i,d})));
+const low=cells.filter(c=>c.v<ALERT).sort((a,b)=>a.v-b.v),weak=cells.reduce((m,c)=>c.v<m.v?c:m);
+const hc=v=>v>=97?'hc3':v>=ALERT?'hc2':'hc1';
+const heat=()=>`<div class="hm"><span></span>${DY.map(d=>`<span>${d}</span>`).join('')}${COV.map((r,i)=>`<span>Shift ${SH[i]}</span>`+r.map(v=>`<i class="${hc(v)}">${v}</i>`).join('')).join('')}</div><p class="lg"><i class="hc3"></i>97% or more <i class="hc2"></i>95–96% <i class="hc1"></i>below 95%</p>`;
+
+/* ---------- before / after slider ---------- */
+const ba=$1('#ba'),bi=$1('#baIn'),af=$1('#baAfter'),miss=Math.round(REQ*(100-weak.v)/100);
+af.innerHTML=`<div class="dh">Packaging line: staffing coverage, next 7 days <span class="pill">Sample</span></div><div class="ds">Operators available in a cautious view (90th-percentile absence), as % of operators required.</div>${heat()}<div class="cl"><b>Shift ${SH[weak.i]}, ${DYF[weak.d]}: ${weak.v}% covered.</b> ${miss} of the ${REQ} operators required are missing. Options: ${miss} cross-trained operators, or about ${miss*7} hours of overtime. The planner decides.</div>`;
+const sb=$$('.seg button');let anim=0;
+function setPos(v){ba.style.setProperty('--pos',v+'%');bi.value=v;sb.forEach(b=>b.setAttribute('aria-pressed',String(Math.abs(+b.dataset.v-v)<6)))}
+function glide(to,dur){cancelAnimationFrame(anim);const from=+bi.value;if(R||!dur){setPos(to);return}const t0=performance.now();(function f(n){const p=clamp((n-t0)/dur),e=1-Math.pow(1-p,3);setPos(from+(to-from)*e);if(p<1)anim=requestAnimationFrame(f)})(t0)}
+bi.addEventListener('input',()=>{cancelAnimationFrame(anim);setPos(+bi.value)});sb.forEach(b=>b.addEventListener('click',()=>glide(+b.dataset.v,900)));
+setPos(R?0:100);let played=false;new IntersectionObserver(es=>{if(es[0].isIntersecting&&!played){played=true;if(!R)setTimeout(()=>glide(0,1800),900)}},{threshold:.7}).observe(ba);
+
+/* ---------- targets (baseline marker, target band) ---------- */
+const TG=[{t:'HR questions resolved without HR staff',d:'Answered by the assistant with a cited source and no HR follow-up, as a share of all questions.',max:100,base:25,lo:50,hi:65,v:'25% → 50–65%',dir:'higher is better'},
+ {t:'Time to assemble the weekly staffing pack',d:'Analyst hours per week. After automation, review time only.',max:20,base:16,lo:0,hi:2,v:'16 h → under 2 h',dir:'lower is better'},
+ {t:'Labour-demand forecast error (WAPE)',d:'Sum of absolute errors ÷ sum of actuals, at shift, skill and day level.',max:30,base:25,lo:12,hi:18,v:'25% → 12–18%',dir:'lower is better'},
+ {t:'Overtime as a share of regular hours',d:'Overtime hours ÷ regular hours worked.',max:12,base:9,lo:6,hi:7,v:'9% → 6–7%',dir:'lower is better'}];
+$1('#tgl').innerHTML=TG.map(k=>`<div class="tg"><div><b>${k.t}</b><small>${k.d}</small></div><div class="bar" aria-hidden="true"><i class="band" style="left:${k.lo/k.max*100}%;width:${(k.hi-k.lo)/k.max*100}%"></i><i class="mk" style="left:${k.base/k.max*100}%"></i></div><div class="tv">${k.v}<small>${k.dir}</small></div></div>`).join('')+'<p class="lg"><i style="background:#C9D3EE"></i>Assumed baseline <i style="background:#3FD6C6"></i>Design target range. In a real engagement we measure the baseline first and report against the targets, including when they are missed.</p>';
+
+/* ---------- savings calculator ---------- */
+{const g=id=>$1('#'+id),state={};
+ function tween(el,to,dec){const from=state[el.id]??0;state[el.id]=to;const t0=performance.now(),d=R?0:450;(function f(n){const p=d?clamp((n-t0)/d):1,v=from+(to-from)*(1-Math.pow(1-p,3));el.textContent=v.toLocaleString('en-US',{minimumFractionDigits:dec,maximumFractionDigits:dec});if(p<1)requestAnimationFrame(f)})(t0)}
+ function calc(){const r=+g('cR').value,m=+g('cM').value,a=+g('cA').value/100,n=+g('cN').value,h=+g('cH').value,b=+g('cB').value/100,c=+g('cC').value;
+  g('vR').textContent=r.toLocaleString('en-US');g('vM').textContent=m;g('vA').textContent=Math.round(a*100)+'%';g('vN').textContent=n;g('vH').textContent=h;g('vB').textContent=Math.round(b*100)+'%';g('vC').textContent=c;
+  const hrs=r*m/60*a+n*h*b;tween(g('oH'),hrs,1);tween(g('oF'),hrs/160,2);tween(g('oY'),hrs*12,0);tween(g('oC'),hrs*12*c,0)}
+ ['cR','cM','cA','cN','cH','cB','cC'].forEach(id=>g(id).addEventListener('input',calc));calc()}
+
+/* ---------- ask your data ---------- */
+function barSVG(vals,labs,o){const W=300,H=118,L=6,B=18,T=10,n=vals.length,st=(W-L*2)/n,bw=st*.56,Y=v=>T+(1-(v-o.min)/(o.max-o.min))*(H-T-B);
+ let s=`<span class="ct">${o.title}</span><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${o.title}">`;
+ if(o.line!=null)s+=`<line class="c-th" x1="${L}" x2="${W-L}" y1="${Y(o.line)}" y2="${Y(o.line)}"/>`;
+ vals.forEach((v,i)=>{const x=L+i*st+(st-bw)/2,y=Y(v);s+=`<rect class="${o.hot&&o.hot(v,i)?'c-hot':'c-bar'}" style="animation-delay:${i*.08}s" x="${x}" y="${y}" width="${bw}" height="${H-B-y}" rx="3"/><text class="c-txt" x="${x+bw/2}" y="${H-5}" text-anchor="middle">${labs[i]}</text><text class="c-txt" x="${x+bw/2}" y="${y-3}" text-anchor="middle">${o.fmt?o.fmt(v):v}</text>`});
+ return s+'</svg>'+(o.lineLab?`<p class="lg"><i style="background:#F4BE5A"></i>Dashed line: ${o.lineLab}</p>`:'')}
+function lineSVG(series,hot,title){const W=300,H=118,L=28,Rr=62,T=10,B=18,all=Object.values(series).flat(),mn=Math.floor(Math.min(...all)),mx=Math.ceil(Math.max(...all)),n=series[hot].length,X=i=>L+i*(W-L-Rr)/(n-1),Y=v=>T+(1-(v-mn)/(mx-mn))*(H-T-B);
+ let s=`<span class="ct">${title}</span><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${title}">`;
+ for(let g=mn;g<=mx;g++)s+=`<line class="c-gd" x1="${L}" x2="${W-Rr}" y1="${Y(g)}" y2="${Y(g)}"/><text class="c-txt" x="${L-4}" y="${Y(g)+3}" text-anchor="end">${g}%</text>`;
+ for(let i=0;i<n;i++)s+=`<text class="c-txt" x="${X(i)}" y="${H-4}" text-anchor="middle">Wk ${i+1}</text>`;
+ Object.entries(series).forEach(([k,a])=>{const h=k===hot;s+=`<path class="${h?'c-lh':'c-lo'}" pathLength="1" d="${a.map((v,i)=>(i?'L':'M')+X(i).toFixed(1)+' '+Y(v).toFixed(1)).join(' ')}"/><text class="c-txt${h?' c-ht':''}" x="${W-Rr+5}" y="${Y(a[n-1])+3}">${k}</text>`});
+ return s+'</svg>'}
+const log=$1('#askLog'),chips=$1('#askChips'),form=$1('#askForm'),inp=$1('#askIn'),dayMin=DY.map((_,d)=>Math.min(...COV.map(r=>r[d])));
+const QS=[
+ {q:'Where is coverage most at risk next week?',kw:['cover','staff','risk','gap','short'],a(){const list=low.map(c=>`Shift ${SH[c.i]} on ${DYF[c.d]} (${c.v}%)`);
+  return{text:`The weakest point is Shift ${SH[weak.i]} on ${DYF[weak.d]}, at ${weak.v}% of required operators, a shortfall of ${100-weak.v}%. ${low.length} shift-day${low.length>1?'s are':' is'} below the ${ALERT}% alert level: ${list.join(', ')}. Options to review: cross-trained staff from another line, overtime, or a change to the plan.`,
+  chart:barSVG(dayMin,DY,{title:'Lowest shift coverage by day, % of required operators',min:80,max:100,line:ALERT,lineLab:'alert level, '+ALERT+'%',hot:v=>v<ALERT})}}},
+ {q:'Which shift has the most overtime?',kw:['overtime','extra hours','ot '],a(){const mx=Math.max(...OT),i=OT.indexOf(mx),avg=mean(OT);
+  return{text:`Shift ${SH[i]} has the most overtime, at ${f1(mx)}% of regular hours, against a three-shift average of ${f1(avg)}%.${weak.i===i?' It is also the least-covered shift next week, so the two signals agree.':''}`,
+  chart:barSVG(OT,SH.map(s=>'Shift '+s),{title:'Overtime by shift, % of regular hours',min:0,max:14,line:avg,lineLab:'three-shift average, '+f1(avg)+'%',hot:v=>v===mx,fmt:f1})}}},
+ {q:"Which department's absenteeism is rising fastest?",kw:['absen','sick','leave'],a(){const ch=Object.entries(ABS).map(([k,a])=>[k,a[a.length-1]-a[0]]).sort((x,y)=>y[1]-x[1]),[top,d]=ch[0],a=ABS[top],others=Math.max(...ch.slice(1).map(c=>Math.abs(c[1])));
+  return{text:`${top}: absenteeism rose from ${f1(a[0])}% to ${f1(a[a.length-1])}% of scheduled days over four weeks, an increase of ${f1(d)} percentage points. The other departments moved by ${f1(others)} points or less. Before acting, check whether this reflects seasonal illness, a shift-pattern change or a data-entry issue.`,
+  chart:lineSVG(ABS,top,'Absenteeism by department, last 4 weeks, % of scheduled days')}}}];
+let busy=false;
+const add=(c,h)=>{const d=document.createElement('div');d.className='msg '+c;d.innerHTML=h;log.appendChild(d);log.scrollTop=log.scrollHeight;return d};
+const match=t=>{t=t.toLowerCase();return QS.find(x=>x.kw.some(k=>t.includes(k)))};
+function typeOut(el,text,done){const w=text.split(' ');if(R){el.textContent=text;return done()}let i=0;(function s(){el.textContent=w.slice(0,++i).join(' ');log.scrollTop=log.scrollHeight;i<w.length?setTimeout(s,24):done()})()}
+function ask(text,item){if(busy)return;busy=true;const u=add('u','');u.textContent=text;const th=add('a think','<i></i><i></i><i></i>');
+ setTimeout(()=>{if(!item){th.className='msg a';th.innerHTML='In this preview I can answer three sample questions about a fictional plant. In a real deployment I would answer from your own governed data and show the sources.<span class="src">Try: coverage, overtime or absence.</span>';busy=false;return}
+  const r=item.a();th.className='msg a';th.innerHTML='<span class="tx"></span>';typeOut($1('.tx',th),r.text,()=>{th.insertAdjacentHTML('beforeend',`<span class="mc">${r.chart}</span><span class="src">Source: sample dataset, fictional plant. Illustrative only.</span>`);log.scrollTop=log.scrollHeight;busy=false})},R?80:800)}
+function typeInto(text,done){if(R){inp.value=text;return done()}let i=0;(function s(){inp.value=text.slice(0,++i);i<text.length?setTimeout(s,20):setTimeout(done,220)})()}
+function run(item){if(busy)return;typeInto(item.q,()=>{inp.value='';ask(item.q,item)})}
+add('a','Hello. I can answer questions about this sample plant’s attendance and shift plan. Pick a question to see how it works.');
+QS.forEach(x=>{const b=document.createElement('button');b.type='button';b.textContent=x.q;b.addEventListener('click',()=>run(x));chips.appendChild(b)});
+form.addEventListener('submit',e=>{e.preventDefault();const t=inp.value.trim();if(!t||busy)return;inp.value='';ask(t,match(t))});
+let auto=false;$1('#case2 [data-t="tr"]').addEventListener('click',()=>{if(!auto){auto=true;if(!R)setTimeout(()=>run(QS[0]),600)}});
+
+/* ---------- insight figure (computed, not hand-drawn) ---------- */
+{const W=520,H=280,L=40,B=48,T=16,Rr=16,conf=x=>1-Math.exp(-3.2*x),cost=x=>.8*Math.pow(x,1.6),net=x=>conf(x)-cost(x);
+ let bx=0,bv=-9;for(let i=0;i<=400;i++){const v=net(i/400);if(v>bv){bv=v;bx=i/400}}
+ let z0=null,z1=null;for(let i=0;i<=400;i++){if(net(i/400)>=.9*bv){if(z0==null)z0=i/400;z1=i/400}}
+ const X=x=>L+x*(W-L-Rr),Y=v=>T+(1-clamp(v))*(H-T-B),path=f=>{let d='';for(let i=0;i<=80;i++){const x=i/80;d+=(i?'L':'M')+X(x).toFixed(1)+' '+Y(f(x)).toFixed(1)}return d};
+ $1('#figSvg').innerHTML=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Stylised chart: confidence rises with diminishing returns, the cost of waiting keeps rising, and net value peaks in a good-enough zone"><rect class="z" x="${X(z0)}" y="${T}" width="${X(z1)-X(z0)}" height="${H-T-B}"/><line class="ax" x1="${L}" y1="${H-B}" x2="${W-Rr}" y2="${H-B}"/><line class="ax" x1="${L}" y1="${T}" x2="${L}" y2="${H-B}"/><path class="p1" pathLength="1" d="${path(conf)}"/><path class="p2" pathLength="1" d="${path(cost)}"/><path class="p3" pathLength="1" d="${path(net)}"/><circle cx="${X(bx)}" cy="${Y(bv)}" r="5" fill="#F4BE5A"/><text class="c-txt" x="${X(bx)}" y="${T+16}" text-anchor="middle" style="fill:#3FD6C6;font-weight:700">Decide here</text><text class="c-txt" x="${(L+W-Rr)/2}" y="${H-14}" text-anchor="middle">Time spent gathering information →</text><text class="c-txt" transform="translate(14 ${(T+H-B)/2}) rotate(-90)" text-anchor="middle">Value →</text></svg>`}
+
+/* ---------- savings tab etc.: nothing else to wire ---------- */
+})();
+</script>
+</body>
+</html>
